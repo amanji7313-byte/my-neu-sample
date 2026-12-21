@@ -1,15 +1,15 @@
-# neutralinojs-minimal
+# my-neu-sample
 
-The default template for a Neutralinojs app. It's possible to use your favorite frontend framework by using [these steps](https://neutralino.js.org/docs/getting-started/using-frontend-libraries).
+A simple Neutralinojs desktop sample application built to explore native APIs.
 
-## Contributors
+## Features
+- Displays local system information (User, OS, Architecture) using `Neutralino.os.getEnv` and global constants.
+- Saves and loads a local text note (`note.txt`) using `Neutralino.filesystem`.
 
-[![Contributors](https://contrib.rocks/image?repo=neutralinojs/neutralinojs-minimal)](https://github.com/neutralinojs/neutralinojs-minimal/graphs/contributors)
+## How to Run
+```bash
+neu run
+```
 
-## License
-
-[MIT](LICENSE)
-
-## Icon credits
-
-- `trayIcon.png` - Made by [Freepik](https://www.freepik.com) and downloaded from [Flaticon](https://www.flaticon.com)
+## Notes
+- Built on Windows as a starter project while getting familiar with Neutralinojs for GSoC 2027.
